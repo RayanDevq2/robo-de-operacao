@@ -1,12 +1,38 @@
 {
- "updated": "2026-11-30T22:13:44.813963+00:00",
+ "updated": "2026-12-02T06:42:51.931792+00:00",
  "best": {
   "id": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
-  "date": "2026-11-30T22:13:44.813932+00:00",
+  "date": "2026-12-02T06:42:51.931763+00:00",
   "by": "regra",
   "motivo": "Escolhida por regra simples: recente, com descrição completa, empresa identificada e acessível para quem está no Brasil."
  },
  "jobs": [
+  {
+   "id": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/staff-product-designer-motion-london-203810",
+   "source": "Arbeitnow",
+   "title": "Staff Product Designer (Motion)",
+   "company": "Deliveroo",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/staff-product-designer-motion-london-203810",
+   "description": "Our Global Structure \n\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we're unlocking new possibilities as one global team.\n Join us in our mission to transform the way people shop and eat, where impact, innovation and growth drive everything we do. Our Product team defines how millions of people experience Deliveroo, turning complex marketplace challenges into simple, high-impact solutions. Working at the intersection of data, design and engineering, we set direction, prioritise what matters most, and deliver outcomes that move the business forward.\n\n We're looking for a Staff Product Designer (Motion) to join our Studio Central team London team. In this role, you'll lead the shift toward build-first motion…",
+   "date": "2026-12-01T22:45:25+00:00",
+   "remote": false,
+   "region": "INT",
+   "niche": "Motion e animação"
+  },
+  {
+   "id": "https://jobicy.com/jobs/165271-3d-animator",
+   "source": "Jobicy",
+   "title": "3D Animator",
+   "company": "BJAK",
+   "location": "South Korea",
+   "url": "https://jobicy.com/jobs/165271-3d-animator",
+   "description": "About BJAK \n\n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.\n\n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.\n\n Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.\n\n We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo.…",
+   "date": "2026-12-01T10:08:10+00:00",
+   "remote": true,
+   "region": "INT",
+   "niche": "Motion e animação"
+  },
   {
    "id": "https://www.arbeitnow.co.uk/jobs/companies/nmcareers/senior-technical-animator-unannounced-project-london-367475",
    "source": "Arbeitnow",
@@ -744,32 +770,6 @@
    "url": "https://www.arbeitnow.com/jobs/companies/agentur-fur-wahre-kommunikation/junior-account-manager-mwd-promotion-werbeagentur-hamburg-45785",
    "description": "Werde Teil unseres Teams als (Junior) Account Manager (m|w|d) \n Du liebst es, mit Menschen zu arbeiten, hast ein Talent für Organisation und möchtest aus guten Ideen echte Erlebnisse schaffen? Perfekt!\n Wenn Du außerdem ein erfahrener Account- oder Projektmanager bist und mit Leidenschaft kreative Projekte umsetzt, dann haben wir genau das Richtige für Dich:\n Wir suchen einen (Junior) Account Manager (m|w|d) für unser modernes Team in Hamburg-Bahrenfeld! \n Wer wir sind \n WAHRE KOMMUNIKATION verbindet Marken und Menschen, für Markenhersteller und Retailer in FMCG, Consumer Goods, Spielwaren und Retail. Unsere Superkraft: Verzahnte Aktivierung in Content, Live und Digital entlang der Customer Journey, von der Leadgenerierung bis zum Abverkauf. 25 Jahre Expertise, gelebt von unserem großartigen Team für die besten Kunden der Welt.\n Marken wie AEG, Jura, Nikon, Acer, JBL und Hisense…",
    "date": "2026-11-02T14:30:39+00:00",
-   "remote": false,
-   "region": "INT",
-   "niche": "Motion e animação"
-  },
-  {
-   "id": "https://jobicy.com/jobs/158377-data-scientist-music-promotion-2",
-   "source": "Jobicy",
-   "title": "Data Scientist - Music Promotion",
-   "company": "Spotify",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/158377-data-scientist-music-promotion-2",
-   "description": "The Music Mission enables Music creators to grow, engage & monetize their fan bases on Spotify . Central to the Music Mission's vision is the development of promotional tools for artist and label teams, powered by Spotify's deep knowledge of listener behavior. Products like Discovery Mode, Marquee, Showcase, Music Videos and Clips enable artists and their teams to grow, monetize and connect with their audience. We're looking for a Data Scientist to join Discovery Mode, part of the Music Mission. Discovery Mode helps artists and music marketers reach new listeners when it matters most. Artists and labels flag priority songs, and our system feeds that signal into the algorithms behind personalized playlists.\n\n In this role, you'll partner with product, engineering, and user research to build the technology that powers Discovery Mode. Your focus will be customer engagement and reporting —…",
-   "date": "2026-11-01T18:19:20+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Motion e animação"
-  },
-  {
-   "id": "https://www.arbeitnow.co.uk/jobs/companies/wordsmith/motion-designer-london-380114",
-   "source": "Arbeitnow",
-   "title": "Motion Designer",
-   "company": "Wordsmith",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wordsmith/motion-designer-london-380114",
-   "description": "Motion Designer \n London / Edinburgh \n\n Wordsmith \n Wordsmith is building the legal operations platform for in-house teams, and we are growing fast.\n We believe in-house legal is becoming one of the most important functions in the AI era. Every business is moving faster, but legal work is still too often scattered across inboxes, chats, documents, and disconnected systems.\n Wordsmith brings that work into one system. Requests come in from across the business, AI agents handle the routine, lawyers stay in control where judgment matters, and every step is captured as work happens.\n We are built for in-house legal, not law firms. Our goal is to help legal teams move faster, reduce unnecessary external counsel spend, and become a function the business can run with.\n More than 500 companies, including Financial Times, Safelite, Trip.com, Canva, Starling, and Sage, use Wordsmith. Backed by…",
-   "date": "2026-11-01T12:40:14+00:00",
    "remote": false,
    "region": "INT",
    "niche": "Motion e animação"
