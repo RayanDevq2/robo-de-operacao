@@ -1,12 +1,25 @@
 {
- "updated": "2026-12-03T11:07:27.455136+00:00",
+ "updated": "2026-12-04T17:49:19.456231+00:00",
  "best": {
   "id": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
-  "date": "2026-12-03T11:07:27.455103+00:00",
+  "date": "2026-12-04T17:49:19.456198+00:00",
   "by": "regra",
   "motivo": "Escolhida por regra simples: recente, com descrição completa, empresa identificada e acessível para quem está no Brasil."
  },
  "jobs": [
+  {
+   "id": "https://jobicy.com/jobs/167411-social-motion-brand-designer",
+   "source": "Jobicy",
+   "title": "Social & Motion Brand Designer",
+   "company": "OKX",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/167411-social-motion-brand-designer",
+   "description": "Who We Are \n\n At OKX , we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\n\n OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.\n\n Across our multiple offices globally, we are united by our core principles: We Before Me , Do the Right Thing , and Get Things Done . These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er. OKX is part of OKG, a group that brings the value of Blockchain to users around the world, through our leading products OKX, OKX Wallet, OKLink and more.\n\n About the Opportunity \n\n…",
+   "date": "2026-12-04T10:21:03+00:00",
+   "remote": true,
+   "region": "INT",
+   "niche": "Motion e animação"
+  },
   {
    "id": "https://www.arbeitnow.fr/jobs/companies/prelude/brand-and-motion-designer-paris-347653",
    "source": "Arbeitnow",
@@ -747,32 +760,6 @@
    "remote": true,
    "region": "INT",
    "niche": "Cursos e educação"
-  },
-  {
-   "id": "https://www.arbeitnow.com/jobs/companies/w3-digital-brands-gmbh/grafik-motion-designer-konstanz-227473",
-   "source": "Arbeitnow",
-   "title": "Grafik- & Motion Designer (m/w/d)",
-   "company": "W3 digital brands GmbH",
-   "location": "Konstanz",
-   "url": "https://www.arbeitnow.com/jobs/companies/w3-digital-brands-gmbh/grafik-motion-designer-konstanz-227473",
-   "description": "Dein Anspruch: Design, das sich bewegt \n Aufgaben\n Du willst nicht weniger als visuelle User-Begeisterung, und das am liebsten in Bewegung. Ob Key Visual, Social Post oder Präsentation: Du gestaltest Grafiken, die knallen und trotzdem sauber ins Markenbild passen. Und wo andere aufhören, fängst du erst richtig an: Du erweckst deine Designs in After Effects zum Leben, mit animierten Social Clips, Erklärvideos und Motion-Elementen, die aus gut richtig gut machen.\n Dabei baust du deine Assets in Illustrator, Photoshop oder Figma so auf, dass der Sprung in die Animation reibungslos klappt. Im Schnitt bringst du alles zusammen, mit dem richtigen Timing und dem passenden Sound.\n Generell stehst du ziemlich auf Teamwork, denn genau wie auf herausragendes Design hast du auch Bock auf herausragende Menschen. Du liebst einfach diesen Mix aus Frei- und Formationsflug, aus Eigenverantwortung und…",
-   "date": "2026-11-04T15:00:55+00:00",
-   "remote": false,
-   "region": "INT",
-   "niche": "Motion e animação"
-  },
-  {
-   "id": "https://jobicy.com/jobs/158659-senior-motion-designer",
-   "source": "Jobicy",
-   "title": "Senior Motion Designer",
-   "company": "Fieldguide",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/158659-senior-motion-designer",
-   "description": "About Us \n\n Fieldguide is establishing a new state of trust for global commerce and capital markets through automating and streamlining the work of assurance and audit practitioners specifically within cybersecurity, privacy, and financial audit. Put simply, we build software for the people who enable trust between businesses.\n\n We’re based in San Francisco, CA, but built as a remote-first company that enables you to do your best work from anywhere. We're backed by top investors including Growth Equity at Goldman Sachs Alternatives, Bessemer Venture Partners, 8VC, Floodgate, Y Combinator, DNX Ventures, Global Founders Capital, Justin Kan, Elad Gil, and more.\n\n We value diversity — in backgrounds and in experiences. We need people from all backgrounds and walks of life to help build the future of audit and advisory. Fieldguide’s team is inclusive, driven, humble and supportive. We are…",
-   "date": "2026-11-03T14:20:27+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Motion e animação"
   }
  ]
 }
