@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-04T17:49:19.456231+00:00",
+ "updated": "2026-12-05T17:50:54.510162+00:00",
  "best": {
   "id": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
-  "date": "2026-12-04T17:49:19.456198+00:00",
+  "date": "2026-12-05T17:50:54.510133+00:00",
   "by": "regra",
   "motivo": "Escolhida por regra simples: recente, com descrição completa, empresa identificada e acessível para quem está no Brasil."
  },
  "jobs": [
+  {
+   "id": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/staff-software-engineer-promotions-platform-leeds-london-203619",
+   "source": "Arbeitnow",
+   "title": "Staff Software Engineer -  Promotions Platform",
+   "company": "Fanaticsfbg",
+   "location": "Leeds; London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/staff-software-engineer-promotions-platform-leeds-london-203619",
+   "description": "<div class=\"content-intro\"><h2 class=\"job-details__description-header text-color-secondary font-family-secondary\" data-bind=\"i18n: 'job-details.employer-description-title'\">About Us</h2>\n<div class=\"job-details__description-content basic-formatter\" data-bind=\"html: pageData().job.corporateDescription\">\n<p>Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting &amp; Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios — maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and…",
+   "date": "2026-12-05T15:55:25+00:00",
+   "remote": false,
+   "region": "INT",
+   "niche": "Motion e animação"
+  },
+  {
+   "id": "https://www.arbeitnow.co.uk/jobs/companies/ramp/senior-motion-designer-campaigns-london-436980",
+   "source": "Arbeitnow",
+   "title": "Senior Motion Designer, Campaigns",
+   "company": "Ramp",
+   "location": "London, UK",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ramp/senior-motion-designer-campaigns-london-436980",
+   "description": "About Ramp \n Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\n The problems are high-stakes, data-dense, and unforgiving.\n We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\n The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\n If you want to build systems that directly shape how companies move and…",
+   "date": "2026-12-05T15:40:12+00:00",
+   "remote": false,
+   "region": "INT",
+   "niche": "Motion e animação"
+  },
   {
    "id": "https://jobicy.com/jobs/167411-social-motion-brand-designer",
    "source": "Jobicy",
@@ -734,32 +760,6 @@
    "remote": false,
    "region": "INT",
    "niche": "Redes sociais e vídeos curtos"
-  },
-  {
-   "id": "https://www.arbeitnow.com/jobs/companies/mammaly/performance-video-editor-designer-all-genders-berlin-447347",
-   "source": "Arbeitnow",
-   "title": "Performance Video Editor & Designer (all genders)",
-   "company": "mammaly",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/mammaly/performance-video-editor-designer-all-genders-berlin-447347",
-   "description": "Deine Aufgaben\n\n Für unseren Content Hub suchen wir dich als Performance Video Editor & Designer (all genders). Du schneidest Video Ads, erstellst AI Ads und gestaltest Static Ads und Content in hoher Taktung, testest und iterierst sie und hältst dabei unsere Marke in jedem Asset auf Kurs.\n\n Deine Aufgaben* Du schneidest Video Ads für Meta, TikTok & Co., vor allem 9:16-Shortform, erstellst AI Ads und gestaltest Static Ads und Carousels.\n\n Du machst aus Shooting-, UGC- und Creator-Material starke Ads und Re-Cuts, auf Basis der Briefings aus dem Paid-Team.\n\n Du bringst eigene Ideen für Formate, Schnitt-Stile und Bildwelten ein.\n\n Rund 80 % deiner Zeit fließen in Paid Ads, der Rest in Organic Social und YouTube.\n\n Du sorgst dafür, dass jedes Video und jedes Static unverkennbar nach mammaly aussieht.\n\n Du baust Testvarianten: neue Hooks, Schnittfolgen, Längen, Musik, Layouts und Claims.\n\n…",
-   "date": "2026-11-05T15:31:04+00:00",
-   "remote": false,
-   "region": "INT",
-   "niche": "Anúncios e tráfego pago"
-  },
-  {
-   "id": "https://jobicy.com/jobs/154532-on-call-video-editor-argentina-contractor-pool",
-   "source": "Jobicy",
-   "title": "On-Call Video Editor - Argentina Contractor pool",
-   "company": "Udacity",
-   "location": "Argentina",
-   "url": "https://jobicy.com/jobs/154532-on-call-video-editor-argentina-contractor-pool",
-   "description": "About Us \n\n Udacity is now an Accenture company, and exciting things are happening! 🚀 We are on a mission of forging futures in tech through radical talent transformation in digital technologies. We offer a unique and immersive online learning platform, powering corporate technical training in fields such as Artificial Intelligence, Machine Learning, Data Science, Autonomous Systems, Cloud Computing and more. Our rapidly growing global organization is revolutionizing how the enterprise market bridges the talent shortage and skills gaps during their digital transformation journey.\n\n Udacity is one of the most exciting companies in Silicon Valley, and is disrupting the way we learn! Named as one of CNBC's Top 50 Disruptors, Udacity is becoming the preferred route for people to obtain the skills they need to get the jobs they want. \n\n We frequently have exciting projects in process, and…",
-   "date": "2026-11-05T03:15:11+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Cursos e educação"
   }
  ]
 }
