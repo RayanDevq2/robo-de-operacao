@@ -1,12 +1,25 @@
 {
- "updated": "2026-12-08T21:15:00.633436+00:00",
+ "updated": "2026-12-09T23:57:40.358515+00:00",
  "best": {
   "id": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
-  "date": "2026-12-08T21:15:00.633385+00:00",
+  "date": "2026-12-09T23:57:40.358473+00:00",
   "by": "regra",
   "motivo": "Escolhida por regra simples: recente, com descrição completa, empresa identificada e acessível para quem está no Brasil."
  },
  "jobs": [
+  {
+   "id": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-vfx-artist-germany-35547",
+   "source": "Arbeitnow",
+   "title": "Senior VFX Artist",
+   "company": "Keywords Intl1",
+   "location": "Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-vfx-artist-germany-35547",
+   "description": "Forgotten Empires is a full-service game developer focused on Windows PC games. Our team consists of 90+ passionate individuals from around the globe, each of whom brings a unique skill set and perspective to the table. Since 2022 we are part of Keywords Studios .\n As a Senior VFX Artist with us, you will use your awesome skills to help us to bring our games to realization. In return, you will be part of a creative and supportive team environment with the ability to have a direct impact on the development of top-tier games.\n Are you up for the challenge?\n Some of the cool stuff you'll be doing:\n Execute outstanding and dramatic effects to life.\n Creating all art needed for visual effects including FX concept, proto and final FX.\n Executing on a range of visual effect styles from realistic to stylized.\n Asset export and implementation into various engines such as Unreal or proprietary…",
+   "date": "2026-12-09T21:20:10+00:00",
+   "remote": true,
+   "region": "INT",
+   "niche": "Motion e animação"
+  },
   {
    "id": "https://jobicy.com/jobs/168053-video-editor-4",
    "source": "Jobicy",
@@ -760,19 +773,6 @@
    "remote": true,
    "region": "INT",
    "niche": "Geral"
-  },
-  {
-   "id": "https://jobicy.com/jobs/160275-senior-3d-animator",
-   "source": "Jobicy",
-   "title": "Senior 3D Animator",
-   "company": "HyperHug",
-   "location": "Cyprus",
-   "url": "https://jobicy.com/jobs/160275-senior-3d-animator",
-   "description": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island , an immersive multiplayer survival shooter for mobile platforms, and we’re always looking for motivated individuals who want to grow with us, contribute their creativity, and help shape the future of our games.\n\n We are looking for a Senior 3D Animator to join the development of our flagship game, Oxide: Survival Island. You will be responsible for creating high-quality first-person and third-person animations for weapons, characters and in-game objects, while collaborating closely with designers, artists, and technical teams to bring immersive gameplay experiences to life.\n\n What You'll Be Doing: \n\n Creating keyframe animations for characters, weapons, and gameplay…",
-   "date": "2026-11-09T15:42:41+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Motion e animação"
   }
  ]
 }
