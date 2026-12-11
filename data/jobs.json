@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-09T23:57:40.358515+00:00",
+ "updated": "2026-12-11T02:27:21.042465+00:00",
  "best": {
   "id": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
-  "date": "2026-12-09T23:57:40.358473+00:00",
+  "date": "2026-12-11T02:27:21.042430+00:00",
   "by": "regra",
   "motivo": "Escolhida por regra simples: recente, com descrição completa, empresa identificada e acessível para quem está no Brasil."
  },
  "jobs": [
+  {
+   "id": "https://www.arbeitnow.fr/jobs/companies/flotte/stagiaire-motion-design-montage-h-f-paris-192751",
+   "source": "Arbeitnow",
+   "title": "Stagiaire Motion design & Montage (H/F)",
+   "company": "FLOTTE",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/flotte/stagiaire-motion-design-montage-h-f-paris-192751",
+   "description": "Flotte recherche un·e stagiaire en motion design et montage pour concevoir et monter les vidéos ads et social de la marque, avec un vrai volume à produire chaque mois.\n Le poste et l'équipe \n Tu es la personne vidéo du pôle pour tout ce qui est ads et social. Tu imagines des concepts courts et natifs, tu montes, tu déclines et tu itères selon les performances.\n Tu travailles au quotidien avec :\n la Responsable communication et marketing et le Responsable e-commerce, qui t'encadrent\n\n le·la Content & Social Media Manager, qui te briefe sur les concepts ads et social\n\n l'alternante social media, pour les Reels, TikTok et UGC\n\n le Responsable Image et l'alternante photo / vidéo, qui portent les contenus de marque\n\n Missions \n Concepts ADS & commerciaux \n Imaginer des concepts vidéo ADS et commerciaux en formats natifs (Meta, TikTok)\n\n Décliner chaque prise de parole du planning marketing…",
+   "date": "2026-12-10T11:30:48+00:00",
+   "remote": false,
+   "region": "INT",
+   "niche": "Motion e animação"
+  },
+  {
+   "id": "https://jobicy.com/jobs/160275-senior-3d-animator",
+   "source": "Jobicy",
+   "title": "Senior 3D Animator",
+   "company": "HyperHug",
+   "location": "Cyprus",
+   "url": "https://jobicy.com/jobs/160275-senior-3d-animator",
+   "description": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island , an immersive multiplayer survival shooter for mobile platforms, and we’re always looking for motivated individuals who want to grow with us, contribute their creativity, and help shape the future of our games.\n\n We are looking for a Senior 3D Animator to join the development of our flagship game, Oxide: Survival Island. You will be responsible for creating high-quality first-person and third-person animations for weapons, characters and in-game objects, while collaborating closely with designers, artists, and technical teams to bring immersive gameplay experiences to life.\n\n What You'll Be Doing: \n\n Creating keyframe animations for characters, weapons, and gameplay…",
+   "date": "2026-12-10T03:12:06+00:00",
+   "remote": true,
+   "region": "INT",
+   "niche": "Motion e animação"
+  },
   {
    "id": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-vfx-artist-germany-35547",
    "source": "Arbeitnow",
@@ -760,19 +786,6 @@
    "remote": true,
    "region": "INT",
    "niche": "Cinema e audiovisual"
-  },
-  {
-   "id": "https://jobicy.com/jobs/154976-senior-video-editor-2",
-   "source": "Jobicy",
-   "title": "Senior Video Editor",
-   "company": "Who Gives A Crap",
-   "location": "Philippines",
-   "url": "https://jobicy.com/jobs/154976-senior-video-editor-2",
-   "description": "Not all heroes wear capes — but plenty of them use toilet paper \n\n Want to challenge yourself at a purpose-led scale up AND make a difference in the world? Come join the revolootion!\n\n Funny name, serious business \n\n We are a leading eco-friendly household essentials business and we donate 50% of our profits to help everyone gain access to clean water and a toilet. As of June 2026, we’ve contributed over $20 million AUD to this mission. Basically, we’re really good at making it easy to do good.\n\n We operate scaling businesses the UK, US and Australia (Canada, soon). Our amazing team is based in Australia, the UK, the Philippines, China, and the US. Our 250+ people to make the biggest possible impact for people and the planet. Over the next 5-10 years, we’re hoping to increase our annual donation tenfold to get us closer to our dream of everyone in the world having access to clean water…",
-   "date": "2026-11-10T03:05:24+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Geral"
   }
  ]
 }
