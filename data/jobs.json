@@ -1,12 +1,25 @@
 {
- "updated": "2026-12-11T02:27:21.042465+00:00",
+ "updated": "2026-12-12T02:18:49.095687+00:00",
  "best": {
   "id": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
-  "date": "2026-12-11T02:27:21.042430+00:00",
+  "date": "2026-12-12T02:18:49.095659+00:00",
   "by": "regra",
   "motivo": "Escolhida por regra simples: recente, com descrição completa, empresa identificada e acessível para quem está no Brasil."
  },
  "jobs": [
+  {
+   "id": "https://www.arbeitnow.com/jobs/companies/the-better-cat/junior-video-editor-content-manager-hamburg-182162",
+   "source": "Arbeitnow",
+   "title": "Junior Video Editor & Content Manager",
+   "company": "The Better Cat",
+   "location": "Hamburg",
+   "url": "https://www.arbeitnow.com/jobs/companies/the-better-cat/junior-video-editor-content-manager-hamburg-182162",
+   "description": "Über The Better Cat \n The Better Cat ist eine Hamburger Katzenfutter-Marke mit Fokus auf artgerechte, präventive Ernährung. Von Nass- und Trockenfutter über gefriergetrocknete Snacks bis zum Appetit Booster für wählerische Fellnasen entwickeln wir Produkte, die Katzen wirklich fressen und die ihnen langfristig guttun.\n Wir sind ein kleines Team mit großem Output. Jede Woche gehen bei uns neue Ads und Creator-Videos raus. Manche floppen, andere gehen durch die Decke, und aus beidem lernen wir. Wenn deine Kreativität richtig etwas bewegen soll, lass uns reden. 💬\n Über die Position \n Du arbeitest eng mit Andrei, unserem Video Editor, und Madison, unserer Creative Strategist, zusammen. Ab Tag 1 kannst du dich kreativ austoben und Ads und Social-Videos schneiden, bei denen Leute aufhören zu scrollen und aus Views Klicks werden. Wenn etwas funktioniert, skalieren wir es. 📈\n Außerdem…",
+   "date": "2026-12-11T23:00:33+00:00",
+   "remote": false,
+   "region": "INT",
+   "niche": "Anúncios e tráfego pago"
+  },
   {
    "id": "https://www.arbeitnow.fr/jobs/companies/flotte/stagiaire-motion-design-montage-h-f-paris-192751",
    "source": "Arbeitnow",
@@ -682,110 +695,6 @@
    "remote": true,
    "region": "INT",
    "niche": "Motion e animação"
-  },
-  {
-   "id": "https://www.arbeitnow.nl/jobs/companies/everai/mid-senior-ai-cinematic-video-editor-freelance-full-remote-netherlands-47369",
-   "source": "Arbeitnow",
-   "title": "Mid/Senior AI Cinematic Video Editor (Freelance - Full Remote - Netherlands)",
-   "company": "EverAI",
-   "location": "Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/everai/mid-senior-ai-cinematic-video-editor-freelance-full-remote-netherlands-47369",
-   "description": "Our Vision & Products\n 🚀 EverAI — Building the Future of AI Companionship \n One of the Top 15 Largest & Fastest-Growing AI Companies in the World \n 50 Million Users in 2 years — Help Us Reach 100M first, 500M next \n\n At EverAI , we’re shaping what it means to connect with AI. With 50 million users and counting , we're not just building products — we're creating entirely new categories.\n Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first .\n And we’re only just getting started! \n\n Our Team\n We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO.\n\n Alexis…",
-   "date": "2026-11-11T18:40:17+00:00",
-   "remote": false,
-   "region": "INT",
-   "niche": "Cinema e audiovisual"
-  },
-  {
-   "id": "https://jobicy.com/jobs/161355-principal-senior-vfx-artist",
-   "source": "Jobicy",
-   "title": "Principal/Senior VFX Artist",
-   "company": "HyperHug",
-   "location": "Cyprus",
-   "url": "https://jobicy.com/jobs/161355-principal-senior-vfx-artist",
-   "description": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island , an immersive multiplayer survival shooter for mobile platforms, and we’re always looking for motivated individuals who want to grow with us, contribute their creativity, and help shape the future of our games.\n\n We’re looking for a Senior VFX Artist to create high-quality, realistic visual effects for weapon skins and other game content. You’ll own the full VFX pipeline — from developing an effect concept to preparing it for integration.\n\n What You'll Be Doing: \n\n Create mobile-optimized VFX, including effects for weapon skins.\n\n Develop effect concepts based on the provided theme, models, animations, and initial ideas.\n\n Own the full VFX pipeline, from defining…",
-   "date": "2026-11-11T17:13:00+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Motion e animação"
-  },
-  {
-   "id": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-motion-planning-engineer-autonomous-driving-land-domain-gilching-275001",
-   "source": "Arbeitnow",
-   "title": "Senior Motion Planning Engineer – Autonomous Driving, Land Domain (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-motion-planning-engineer-autonomous-driving-land-domain-gilching-275001",
-   "description": "About the role: \n As Senior Motion Planning Engineer – Autonomous Driving, Land Domain , you will play a key role in shaping how our autonomous ground systems navigate safely, efficiently, and robustly through complex environments. You will develop motion planning capabilities that transform perception, localization, maps, mission objectives, and vehicle constraints into decisions and trajectories that our autonomous vehicles can execute in the real world.\n You will take strong technical ownership of motion planning systems, architecture, and engineering decisions. You will contribute hands-on to complex technical challenges, challenge existing approaches, evaluate trade-offs, and continuously improve the reliability, scalability, and real-world performance of our planning capabilities.\n As a senior engineer, you will act as a technical sparring partner for other engineers. You will…",
-   "date": "2026-11-11T14:20:11+00:00",
-   "remote": false,
-   "region": "INT",
-   "niche": "Motion e animação"
-  },
-  {
-   "id": "https://jobicy.com/jobs/161269-mid-senior-ai-cinematic-video-editor-freelance-full-remote-austria",
-   "source": "Jobicy",
-   "title": "Mid/Senior AI Cinematic Video Editor (Freelance - Full Remote - Austria)",
-   "company": "EverAI",
-   "location": "Austria",
-   "url": "https://jobicy.com/jobs/161269-mid-senior-ai-cinematic-video-editor-freelance-full-remote-austria",
-   "description": "Our Vision & Products\n\n 🚀 EverAI — Building the Future of AI Companionship \n\n One of the Top 15 Largest & Fastest-Growing AI Companies in the World \n\n 50 Million Users in 2 years — Help Us Reach 100M first, 500M next \n\n At EverAI , we’re shaping what it means to connect with AI. With 50 million users and counting , we're not just building products — we're creating entirely new categories.\n\n Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first .\n\n And we’re only just getting started! \n\n Our Team\n\n We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO.\n\n Alexis…",
-   "date": "2026-11-11T11:05:39+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Cinema e audiovisual"
-  },
-  {
-   "id": "https://jobicy.com/jobs/161267-mid-senior-ai-cinematic-video-editor-freelance-full-remote-denmark",
-   "source": "Jobicy",
-   "title": "Mid/Senior AI Cinematic Video Editor (Freelance - Full Remote - Denmark)",
-   "company": "EverAI",
-   "location": "Denmark",
-   "url": "https://jobicy.com/jobs/161267-mid-senior-ai-cinematic-video-editor-freelance-full-remote-denmark",
-   "description": "Our Vision & Products\n\n 🚀 EverAI — Building the Future of AI Companionship \n\n One of the Top 15 Largest & Fastest-Growing AI Companies in the World \n\n 50 Million Users in 2 years — Help Us Reach 100M first, 500M next \n\n At EverAI , we’re shaping what it means to connect with AI. With 50 million users and counting , we're not just building products — we're creating entirely new categories.\n\n Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first .\n\n And we’re only just getting started! \n\n Our Team\n\n We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO.\n\n Alexis…",
-   "date": "2026-11-11T11:05:16+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Cinema e audiovisual"
-  },
-  {
-   "id": "https://jobicy.com/jobs/161265-mid-senior-ai-cinematic-video-editor-freelance-full-remote-uk",
-   "source": "Jobicy",
-   "title": "Mid/Senior AI Cinematic Video Editor (Freelance - Full Remote - UK)",
-   "company": "EverAI",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/161265-mid-senior-ai-cinematic-video-editor-freelance-full-remote-uk",
-   "description": "Our Vision & Products\n\n 🚀 EverAI — Building the Future of AI Companionship \n\n One of the Top 15 Largest & Fastest-Growing AI Companies in the World \n\n 50 Million Users in 2 years — Help Us Reach 100M first, 500M next \n\n At EverAI , we’re shaping what it means to connect with AI. With 50 million users and counting , we're not just building products — we're creating entirely new categories.\n\n Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first .\n\n And we’re only just getting started! \n\n Our Team\n\n We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO.\n\n Alexis…",
-   "date": "2026-11-11T11:05:12+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Cinema e audiovisual"
-  },
-  {
-   "id": "https://jobicy.com/jobs/161237-mid-senior-ai-cinematic-video-editor-freelance-full-remote-finland",
-   "source": "Jobicy",
-   "title": "Mid/Senior AI Cinematic Video Editor (Freelance - Full Remote - Finland)",
-   "company": "EverAI",
-   "location": "Finland",
-   "url": "https://jobicy.com/jobs/161237-mid-senior-ai-cinematic-video-editor-freelance-full-remote-finland",
-   "description": "Our Vision & Products\n\n 🚀 EverAI — Building the Future of AI Companionship \n\n One of the Top 15 Largest & Fastest-Growing AI Companies in the World \n\n 50 Million Users in 2 years — Help Us Reach 100M first, 500M next \n\n At EverAI , we’re shaping what it means to connect with AI. With 50 million users and counting , we're not just building products — we're creating entirely new categories.\n\n Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first .\n\n And we’re only just getting started! \n\n Our Team\n\n We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO.\n\n Alexis…",
-   "date": "2026-11-11T09:42:06+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Cinema e audiovisual"
-  },
-  {
-   "id": "https://jobicy.com/jobs/161235-mid-senior-ai-cinematic-video-editor-freelance-full-remote-portugal",
-   "source": "Jobicy",
-   "title": "Mid/Senior AI Cinematic Video Editor (Freelance - Full Remote - Portugal)",
-   "company": "EverAI",
-   "location": "Portugal",
-   "url": "https://jobicy.com/jobs/161235-mid-senior-ai-cinematic-video-editor-freelance-full-remote-portugal",
-   "description": "Our Vision & Products\n\n 🚀 EverAI — Building the Future of AI Companionship \n\n One of the Top 15 Largest & Fastest-Growing AI Companies in the World \n\n 50 Million Users in 2 years — Help Us Reach 100M first, 500M next \n\n At EverAI , we’re shaping what it means to connect with AI. With 50 million users and counting , we're not just building products — we're creating entirely new categories.\n\n Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first .\n\n And we’re only just getting started! \n\n Our Team\n\n We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO.\n\n Alexis…",
-   "date": "2026-11-11T09:41:44+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Cinema e audiovisual"
   }
  ]
 }
