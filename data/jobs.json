@@ -1,12 +1,25 @@
 {
- "updated": "2026-12-12T02:18:49.095687+00:00",
+ "updated": "2026-12-13T01:00:59.092161+00:00",
  "best": {
   "id": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
-  "date": "2026-12-12T02:18:49.095659+00:00",
+  "date": "2026-12-13T01:00:59.092118+00:00",
   "by": "regra",
   "motivo": "Escolhida por regra simples: recente, com descrição completa, empresa identificada e acessível para quem está no Brasil."
  },
  "jobs": [
+  {
+   "id": "https://www.arbeitnow.co.uk/jobs/companies/jellyfish/senior-video-editor-london-91281",
+   "source": "Arbeitnow",
+   "title": "Senior Video Editor",
+   "company": "Jellyfish",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/jellyfish/senior-video-editor-london-91281",
+   "description": "The Brandtech Group brings together global talent, creative expertise, and proprietary technology to help major brands build better, faster, and more effective marketing. At the heart of our approach is Pencil , our AI-powered platform that connects creative workflows and production processes to deliver high-performing work at scale.\n As part of the wider Brandtech Group, Jellyfish turns big ideas into practical, everyday reality on a global scale. We bring together international teams, client partners, and production environments, rethinking how design and content creation work so that AI and human creativity complement each other seamlessly.\n\n Job Description \n In this role you will specialise in large-scale content adaptation and localisation for a new global acount—one of the world’s largest beauty and cosmetics companies. Reporting to the Senior Post-Production Director, you will…",
+   "date": "2026-12-12T18:40:13+00:00",
+   "remote": false,
+   "region": "INT",
+   "niche": "Motion e animação"
+  },
   {
    "id": "https://www.arbeitnow.com/jobs/companies/the-better-cat/junior-video-editor-content-manager-hamburg-182162",
    "source": "Arbeitnow",
@@ -682,19 +695,6 @@
    "remote": true,
    "region": "INT",
    "niche": "Geral"
-  },
-  {
-   "id": "https://jobicy.com/jobs/155155-senior-2d-animator",
-   "source": "Jobicy",
-   "title": "Senior 2D Animator",
-   "company": "Playson",
-   "location": "Europe",
-   "url": "https://jobicy.com/jobs/155155-senior-2d-animator",
-   "description": "About the Role \n\n The 2D Animator role at Playson is all about exciting projects and new game mechanics. We're constantly exploring new technologies and optimising our processes. Your ideas will thrive in a dynamic environment where top industry games are created. Enjoy access to the latest tools, plugins, and training!\n\n Key Responsibilities \n\n Create high-quality animations that meet game standards\n\n Pitch ideas for the visual style of features and games\n\n Collaborate with illustrators and product owners to animate characters, environments, and effects\n\n Export and optimise animations for game use\n\n Work with programmers to ensure top-quality animations within technical constraints\n\n Brainstorm new game ideas with the team\n\n Requirements \n\n 3+ years of professional animation experience in Casino Games or similar fields\n\n Solid experience with Esoteric Spine, Adobe After Effects +…",
-   "date": "2026-11-12T03:41:15+00:00",
-   "remote": true,
-   "region": "INT",
-   "niche": "Motion e animação"
   }
  ]
 }
