@@ -1,12 +1,25 @@
 {
- "updated": "2026-12-16T04:13:13.552041+00:00",
+ "updated": "2026-12-16T19:22:34.148477+00:00",
  "best": {
   "id": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
-  "date": "2026-12-16T04:13:13.552006+00:00",
+  "date": "2026-12-16T19:22:34.148445+00:00",
   "by": "regra",
   "motivo": "Escolhida por regra simples: recente, com descrição completa, empresa identificada e acessível para quem está no Brasil."
  },
  "jobs": [
+  {
+   "id": "https://jobicy.com/jobs/169287-senior-vfx-artist",
+   "source": "Jobicy",
+   "title": "Senior VFX Artist",
+   "company": "HyperHug",
+   "location": "Cyprus",
+   "url": "https://jobicy.com/jobs/169287-senior-vfx-artist",
+   "description": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island , an immersive multiplayer survival shooter for mobile platforms, and we’re always looking for motivated individuals who want to grow with us, contribute their creativity, and help shape the future of our games.\n\n We’re looking for a Senior VFX Artist to create high-quality, realistic visual effects for weapon skins and other game content. You’ll own the full VFX pipeline — from developing an effect concept to preparing it for integration.\n\n What You'll Be Doing: \n\n Create mobile-optimized VFX, including effects for weapon skins.\n\n Develop effect concepts based on the provided theme, models, animations, and initial ideas.\n\n Own the full VFX pipeline, from defining…",
+   "date": "2026-12-16T09:36:17+00:00",
+   "remote": true,
+   "region": "INT",
+   "niche": "Motion e animação"
+  },
   {
    "id": "https://jobicy.com/jobs/169197-legal-counsel-fda-advertising-promotion",
    "source": "Jobicy",
